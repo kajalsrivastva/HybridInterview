@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HybridInterview.Core\HybridInterview.Core.csproj" />
+    <ProjectReference Include="..\HybridInterview.DataModel\HybridInterview.DataModel.csproj" />
+    <ProjectReference Include="..\HybridInterview.Repositories\HybridInterview.Repositories.csproj" />
+    <ProjectReference Include="..\HybridInterview.ViewModel\HybridInterview.ViewModel.csproj" />
+  </ItemGroup>
+
+</Project>

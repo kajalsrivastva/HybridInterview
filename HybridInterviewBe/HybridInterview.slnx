@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="HybridInterview.Core/HybridInterview.Core.csproj" />
+  <Project Path="HybridInterview.DataModel/HybridInterview.DataModel.csproj" />
+  <Project Path="HybridInterview.Repositories/HybridInterview.Repositories.csproj" />
+  <Project Path="HybridInterview.Services/HybridInterview.Services.csproj" />
+  <Project Path="HybridInterview.ViewModel/HybridInterview.ViewModel.csproj" />
+  <Project Path="HybridInterview.WebApi/HybridInterview.WebApi.csproj" />
+</Solution>
